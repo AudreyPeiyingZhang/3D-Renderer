@@ -1,0 +1,37 @@
+﻿  Main.c
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(40,1): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(42,1): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(116,28): warning C4305: '+=': truncation from 'double' to 'float'
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(117,28): warning C4305: '+=': truncation from 'double' to 'float'
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(118,28): warning C4305: '+=': truncation from 'double' to 'float'
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(222,58): warning C4244: '*=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(223,59): warning C4244: '*=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(229,58): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(230,59): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(208,1): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(291,37): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(291,59): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(292,37): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(292,59): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(293,37): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(293,59): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(302,37): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(302,59): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(303,37): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(303,59): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(304,37): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(304,59): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(315,37): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(315,59): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(316,37): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(316,59): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(317,37): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(317,59): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(324,47): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(324,73): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(325,47): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(325,73): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(326,47): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(326,73): warning C4244: 'function': conversion from 'float' to 'int', possible loss of data
+C:\Users\Peiying Zhang\Desktop\3DRenderer\3DRenderer\Main.c(348,16): warning C4026: function declared with formal parameter list
+  3DRenderer.vcxproj -> C:\Users\Peiying Zhang\Desktop\3DRenderer\Debug\3DRenderer.exe
